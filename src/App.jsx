@@ -14,6 +14,7 @@ import Contact from "./pages/Contact.jsx";
 import Admin from "./pages/Admin.jsx";
 import Compare from "./pages/Compare.jsx";
 export default function App() {
+  
   const { pathname } = useLocation();
   useEffect(() => {
     window.scrollTo({ top: 0 });
